@@ -584,6 +584,10 @@ section p {
     box-shadow: 0 0 15px red;
 }
 
+
+
+
+
 .relationship-link {
     text-align: center;
     margin: 50px 0 25px;
@@ -621,7 +625,7 @@ section p {
     box-shadow: 0 0 20px #c77dff;
 }
 
-/* THE PINK AND PURPLE MODE */
+/* PINK AND PURPLE */
 
 body.love-mode {
     background: #190b20;
@@ -667,7 +671,11 @@ body.love-mode footer {
         grid-template-columns: repeat(2, 1fr);
     }
 }
-/* FOOTER */
+
+
+
+
+
 footer {
     background-color: #800000;
     color: rgb(255, 255, 255);
@@ -678,6 +686,10 @@ footer {
 footer p {
     margin: 5px;
 }
+
+
+
+
 
 
 @media (max-width: 600px) {
