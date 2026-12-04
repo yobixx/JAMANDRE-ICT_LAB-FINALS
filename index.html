@@ -22,29 +22,35 @@
         <p> Getting to Know On ICT-LAB</font></p>
 </header>
 
-        <nav class="nav-head"> 
+<div class="sticky-nav">
+    <button class="nav-toggle" onclick="toggleNav()">
+        MENU <span id="arrow">⌄</span>
+    </button>
+
+       <nav id="navMenu" class="nav-menu">
+
             <ul>
                 <li><a href="#home">Home</a></li>
                 <li><a href="#biography">Biography</a></li>
-                 <li><a href="#about">About</a></li>
+                <li><a href="#about">About</a></li>
                 <li><a href="#hobbies">Hobbies</a></li>
                 <li><a href="#gallery">Gallery</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
-    
+</div>  
 
-    <section id="home" class="home-page">
+
+
+
+<section id="home" class="home-page">
        <a href="#biography" class="more-button"> MORE <span>➜</span></a>
-    </section>
+</section>
+
+
 
 <section id="biography" class="bio-page">
-<p>
-
-
-
-
-</p>
+    <p><br><br></p>
     <div class="bio-heading">
         <h1>MY BIOGRAPHY</h1>
         <p>THE PERSON BEHIND THE SCREEN</p>
@@ -82,13 +88,11 @@
     </div>
 
 </section>
-    <section id="about">
-       <p>
 
 
 
-    
-</p>
+<section id="about">
+        <p><br><br></p> 
         <h1>ABOUT ME</h1>
         <font face="times new roman"><p>
          HI! I am Marian Shanell S. Jamandre, a current student of the Technological University of the Philippines,<br>
@@ -129,16 +133,13 @@
         while trying to make something meaningful out of life. I may not have everything planned out, and I may not know <br>
         exactly where life will take me, but I am looking forward to discovering it. After all, I once dreamed of reaching <br>
         outer space, and although my destination has changed, I still have a whole universe of possibilities waiting ahead of me. </p>
-        </p></font></section>
+        </p></font>
+</section>
 
-    <section class="image-gallery">
+
+<section class="image-gallery">
     
-       <p>
-
-
-
-    
-</p>
+    <p><br><br></p>
     <h1 class="gallery">MY COLLECTION OF MOMENTS</h1>
     <h4>THE VERY GOOFY PICS I HAVE</h4>
 
@@ -203,13 +204,12 @@
 
         </div>
 </section>
-    </section>
 
 
-    <section id="hobbies">
-        <h1>MY HOBBIES</h1>
-       <div class="hobby-container">
 
+ <section id="hobbies">
+    <h1>MY HOBBIES</h1>
+    <div class="hobby-container">
     <div class="hobby-card">
         <img src="image/drawing.png" alt="My hobby">
         <div class="hobby-text">
@@ -249,10 +249,11 @@
         </div>
     </div>
 
-</div>
-    </section>
+    </div>
+</section>
 
  
+
 <section id="gallery">
 
     <span class="section-label"> <h2>GALLERY</h2> </span>
@@ -300,13 +301,8 @@
     </p>
 </section>
 
-    <section id="contact">
-          <p>
-
-
-
-    
-        </p>
+<section id="contact">
+    <p><br><br></p>
         <p>Submitted to: Prof. Hilda Robino</p>
         <p>Submitted by: Marian Shanell S. Jamandre</p>
         <p>Course: BTVETED-COMPRO-1Y-1A</p>
@@ -314,10 +310,12 @@
         <p>Email: jamandremarianshanell@gmail.com</p>
         <p>Phone: +63 906 297 3667</p>
         <p>Location: Las Piñas City, Philippines</p>
-    </section>
+</section>
 
-    <!-- FOOTER -->
-    <footer>
+    
+
+
+<footer>
         
         <p>&copy; 2026 Marian Shanell S. Jamandre</p>
         <p>All Rights Reserved.</p>
@@ -326,7 +324,20 @@
        class="instagram-button">
        VISIT MY INSTAGRAM
     </a>
-    </footer>
+</footer>
+
+
+<script>
+function toggleNav() {
+    const nav = document.getElementById("navMenu");
+    const container = document.querySelector(".sticky-nav");
+
+    nav.classList.toggle("show");
+    container.classList.toggle("open");
+}
+</script>
+
+
 
 </body>
 </html>
